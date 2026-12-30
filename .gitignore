@@ -1,0 +1,30 @@
+# Only what is needed to build, test and run CloudClip is tracked.
+
+# Dependencies
+node_modules/
+
+# Build output
+/backend/target/
+/frontend/.next/
+/frontend/out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Notes, and tooling for editors and AI assistants
+/docs/
+AGENTS.md
+CLAUDE.md
+.claude/
+.impeccable/
+.idea/
+.vscode/
+*.iml
+
+# Local settings and secrets
+.env*
+*.pem
+
+# Logs, coverage and system files
+*.log
+coverage/
+.DS_Store
