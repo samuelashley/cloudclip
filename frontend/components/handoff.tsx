@@ -46,7 +46,7 @@ export function Handoff() {
             <span className="grid size-20 place-items-center rounded-2xl bg-tint text-tintink">
               <Icon className="size-9" strokeWidth={1.75} aria-hidden />
             </span>
-            <h3 className="mt-6 text-lg font-bold">{title}</h3>
+            <h2 className="mt-6 text-lg font-bold">{title}</h2>
             <p className="mt-2 max-w-[28ch] text-balance text-muted">{text}</p>
           </li>
         </Fragment>

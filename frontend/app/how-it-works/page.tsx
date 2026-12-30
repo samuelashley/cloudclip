@@ -1,9 +1,14 @@
-import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { Handoff } from "@/components/handoff";
 import { PageTransition } from "@/components/page-transition";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = { title: "How it works" };
+export const metadata = pageMetadata({
+  title: "How CloudClip Works: Encryption, Keys and Deletion",
+  description:
+    "CloudClip encrypts text with AES-256-GCM in your browser and never sends the key. See what is stored, when a clip is deleted and what it can't protect.",
+  path: "/how-it-works/",
+});
 
 const POINTS: [string, ReactNode][] = [
   [

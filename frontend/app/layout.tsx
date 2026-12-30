@@ -2,15 +2,17 @@ import type { Metadata } from "next";
 import { Hanken_Grotesk, JetBrains_Mono } from "next/font/google";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
+import { OWNER } from "@/lib/site";
 import "./globals.css";
 
 const hanken = Hanken_Grotesk({ variable: "--font-hanken", subsets: ["latin"] });
 const jetbrains = JetBrains_Mono({ variable: "--font-jetbrains", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: { default: "CloudClip", template: "%s | CloudClip" },
-  description:
-    "Share text or code once. It is encrypted in your browser, expires on a timer and can be deleted after one read.",
+  applicationName: "CloudClip",
+  authors: [{ name: OWNER.name, url: OWNER.github }],
+  // Phones would otherwise turn a PIN into a phone link.
+  formatDetection: { telephone: false },
 };
 
 // Runs before first paint so the saved theme never flashes.

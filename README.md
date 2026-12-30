@@ -63,6 +63,7 @@ Set these as environment variables.
 | `CLIP_STORE` | `memory` | `memory` loses clips on restart. `dynamodb` keeps them |
 | `CLIPS_TABLE_NAME` | none | Required for `dynamodb` |
 | `TRUSTED_PROXIES` | none | Your proxy's addresses, such as `10.0.0.0/8`. **Set this behind a proxy**, or all visitors share one rate limit |
+| `NEXT_PUBLIC_SITE_URL` | none | The public address, such as `https://cloudclip.example`. **Set it when building the frontend for production**: canonical links, the sitemap and link previews need it |
 | `API_ORIGIN` | `http://localhost:8080` | Where the frontend development server sends `/api` |
 
 The DynamoDB table needs a string partition key named `pin`, with TTL enabled on `expires_at`. The server uses the standard AWS region and credential settings, and needs `GetItem`, `PutItem` and `DeleteItem` on the table.
